@@ -2,7 +2,7 @@ Following is the list of blog which will be part of Explore ML Tools series and 
 
 - [x] AWS Textract
 - [x] AWS Forecast
-- [ ] AWS Transcribe
+- [x] AWS Transcribe
 - [ ] AWS Translate
 - [ ] AWS Polly
 - [ ] AWS Comprehend
